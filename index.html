@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="부산과 전국 소상공인의 지원금, 정책자금, 경영지원, 입찰·계약 공고 및 마감 일정을 한눈에 확인하세요.">
+<title>비담 | 지원사업 한눈에 보기</title>
+<meta name="theme-color" content="#245df0">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2040%2040%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22a%22%20x2%3D%22.8%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23538bff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23194ae9%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cpath%20fill%3D%22url(%23a)%22%20fill-rule%3D%22evenodd%22%20d%3D%22M4%209C4%205.7%206.7%203%2010%203H24C34%203%2037%2014%2030%2019C40%2023%2036%2037%2025%2037H4ZM13%2010V17L22%2014C25%2013%2024%2010%2021%2010ZM13%2024V30H23C28%2030%2028%2022%2023%2022Z%22%2F%3E%3Cpath%20fill%3D%22%238cbcff%22%20d%3D%22M4%2021.4L13%2018V24L4%2027.6Z%22%2F%3E%3C%2Fsvg%3E%0D%0A" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}
+:root{--blue:#245df0;--blue-dark:#144bda;--ink:#192438;--mid:#48566c;--muted:#68768b;--line:#e3e8f0;--soft:#f6f8fc;--radius:18px;color:var(--ink);background:#f6f8fb;font:16px/1.5 "Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;letter-spacing:-.031em;font-synthesis:none}
+body,h1,h2,h3,p,dl,dd{margin:0}body{min-height:100vh}button,a,input{font:inherit;letter-spacing:inherit;color:inherit}button,a{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}button{border:0;background:none;padding:0}button:disabled{cursor:default;opacity:.55}a{text-decoration:none}button,a,svg{transition:background-color .16s,color .16s,border-color .16s}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #6fa4ff;outline-offset:3px}button,small,a{word-break:keep-all}svg{display:block;flex-shrink:0}h1,h2,h3,b,strong{line-height:1.37;letter-spacing:-.041em}h1{font-size:1.9rem;font-weight:760}h2{font-size:1.24rem;font-weight:710}h3{font-size:1.04rem;font-weight:700}.wrap{width:min(1200px,91%);margin-inline:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}.bar,.logo,nav,.company,.pageHead,.stamp,.eyebrow,.deadlineTitle,.deadlineTitle h2,.deadlineTitle button,.deadlineRows button,.tools,.actions,.cats,.search,.outline,.primary,.name,.sort,.modalTop,.links,.applied,.month,.calHead,.agendaTitle,.legend,.evlist button div{display:flex;align-items:center}
+.bar{height:76px;gap:clamp(50px,6vw,100px)}.logo{font-size:1.57rem;font-weight:840;gap:7px;letter-spacing:-.065em;color:#111e39}.logo img{width:33px;height:33px}nav{height:100%;gap:clamp(24px,3vw,49px)}nav a{position:relative;display:flex;align-items:center;height:100%;color:#526077;font-weight:560;letter-spacing:-.036em;font-size:1.03rem}nav a[aria-current],nav a:hover,.company:hover,.deadlineTitle button:hover,.sort:hover,.sort.sorted,.total button{color:var(--blue)}nav a[aria-current]{font-weight:720}nav a[aria-current]:after{content:"";position:absolute;inset:auto 0 -1px;height:3px;background:var(--blue);border-radius:3px 3px 0 0}#savedCount:not(:empty){font-size:.78rem;line-height:1.45;padding:1px 6px;border-radius:12px;background:#eef4ff;color:var(--blue);margin-left:5px}.company{gap:9px;margin-left:auto;font-size:.925rem;font-weight:610;color:#344158}.company span:first-child,.tile,.save,.x,.empty>svg,.month button:not(.outline){display:grid;place-items:center;flex:none}.company span:first-child{width:33px;height:33px;background:#edf3ff;border-radius:50%;color:var(--blue)}.company span:last-child{color:#71809a}
+main{padding-top:35px}.pageHead,.tools,.deadlineTitle,.calHead,.agendaTitle{justify-content:space-between}.pageHead{margin-bottom:23px;gap:10px}.stamp{gap:6px;color:var(--muted);font-size:.89rem;font-weight:450;letter-spacing:-.014em}.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 3px 8px #20396403}
+.highlights{display:grid;grid-template-columns:minmax(0,1.64fr) minmax(355px,1fr);gap:22px}.highlights>div{min-height:240px}#hero{isolation:isolate;position:relative;border-radius:var(--radius);overflow:hidden;background:radial-gradient(ellipse at 88% 28%,#cddfff 0%,transparent 51%),linear-gradient(110deg,#eaf2ff 8%,#e4eeff 47%,#d7e7ff);display:flex;align-items:center}
+#hero img{position:absolute;z-index:-1;width:42%;height:99%;object-fit:contain;right:1%;top:0}.heroText{padding:28px 0 32px clamp(25px,2.7vw,39px);width:64%}.eyebrow{color:#245be1;gap:6px;font-weight:690;font-size:.94rem}.heroText h2{margin:12px 0 7px;color:#12223e;font-weight:775;font-size:clamp(1.46rem,2.06vw,1.82rem);line-height:1.35;letter-spacing:-.052em;word-break:keep-all}.heroText p{color:#52617a;font-size:1.01rem;line-height:1.65;max-width:330px;word-break:keep-all}.heroText p b{color:#214eae;font-weight:670}.primary,.outline{border-radius:10px;height:42px;justify-content:center;font-size:.92rem;gap:7px;padding-inline:16px;font-weight:570;white-space:nowrap}.primary{background:var(--blue);color:white;font-weight:640}.primary:hover{background:var(--blue-dark)}.heroText .primary{margin-top:21px;min-width:106px;box-shadow:0 3px 6px #3062e418}.dots{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);display:flex;align-items:center}.dots button{padding:10px 3px}.dots button:after{content:"";display:block;height:7px;width:7px;border-radius:12px;background:#adbfdf}.dots button[aria-pressed=true]:after{background:var(--blue);width:20px}
+.deadlines{padding:24px 27px 15px;display:flex;flex-direction:column}.deadlineTitle{margin-bottom:10px}.deadlineTitle h2{gap:9px;font-size:1.2rem}.deadlineTitle h2 svg{color:var(--blue)}.deadlineTitle button{gap:3px;color:var(--muted);font-size:.875rem;font-weight:500;padding:5px 0}.deadlineRows{flex:1;display:grid;grid-auto-rows:1fr}.deadlineRows button{border-top:1px solid #eef1f6;gap:13px;min-width:0;text-align:left;font-size:.98rem;font-weight:550;letter-spacing:-.035em}.deadlineRows button:first-child{border-top:0}.nearName{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#28364c}.deadlineRows button:hover .nearName,.entry:hover .name button{color:var(--blue)}.nearDate{margin-left:auto;color:var(--muted);font-size:.91rem;letter-spacing:-.01em;font-variant-numeric:tabular-nums}.dd,.status{display:inline-flex;align-items:center;justify-content:center;flex:none;line-height:1.48;color:#2d62d8;background:#edf4ff;border-radius:6px;font-size:.875rem;min-width:53px;padding:3px 7px;font-weight:650;letter-spacing:-.01em}.dd.hot{background:#fff0ee;color:#e35043}.dd.past,.hold{color:#69758a;background:#eef1f5}.status:not(.hold){background:#e7f8f2;color:#097854}
+.board{margin-top:33px}.tools{gap:12px;margin-bottom:17px;flex-wrap:wrap}.cats{gap:7px;flex-wrap:wrap}.cats button{height:40px;padding:0 16px;border-radius:24px;background:white;border:1px solid #e1e6ee;color:#55637a;font-weight:520;font-size:.94rem;white-space:nowrap}.cats button span{font-variant-numeric:tabular-nums;margin-left:2px;font-size:.91rem}.cats button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:650}.cats button:hover:not([aria-pressed=true]),.outline:hover:not(:disabled),.outline.active{border-color:#a9c5ff;color:var(--blue);background:#f4f8ff}
+.actions{gap:9px}.outline,.search{background:white;color:#3f4b62;border:1px solid #dce3ed}.outline{padding-inline:14px}.search{width:clamp(220px,19vw,267px);border-radius:10px;padding:0 13px;gap:9px;height:42px;color:#8290a5}.search input{padding:0;min-width:0;width:100%;background:transparent;border:0;outline:0;color:var(--ink);font-size:.94rem}.search:focus-within{border-color:#87adff;box-shadow:0 0 0 3px #dae6ff}.search input::placeholder{color:#8995a9}.export{width:42px;padding:0}
+.sheet{border-radius:16px;overflow:hidden}.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(95px,.77fr) minmax(0,1.45fr) minmax(55px,.47fr) minmax(174px,1.05fr) 42px;gap:12px;padding:0 25px;align-items:center}.bid .grid{grid-template-columns:minmax(0,2fr) minmax(80px,.64fr) minmax(0,1.24fr) minmax(115px,.85fr) minmax(154px,1.05fr) 42px}.labels{background:#fafbfd;color:#657289;font-size:.9rem;font-weight:540;min-height:49px;border-bottom:1px solid var(--line)}.labels>div:last-child{text-align:center}.sort{gap:5px;font-weight:inherit}.sort svg{color:#8492a8}.entry{cursor:pointer;min-height:82px;padding-block:15px;border-top:1px solid #edf0f5;color:#3b485e;font-size:.96rem;word-break:keep-all}.labels+.entry{border:0}.entry:hover{background:#f9fbff}.name{gap:14px}.name button{text-align:left;color:var(--ink);font-size:1.035rem;font-weight:650;line-height:1.42;letter-spacing:-.038em}.name small,.region small,.evlist small{display:block;font-size:.865rem;color:var(--muted);margin-top:3px}.tile{width:43px;height:43px;border-radius:13px}.tile svg{stroke-width:1.85}.amber{background:#fff4da;color:#e99b06}.amber svg{fill:#ffe492}.blue{background:#ebf2ff;color:#3974e9}.mint{background:#e0f8f2;color:#03997e}.purple{background:#f1edff;color:#8356df}.sky{background:#e2f6ff;color:#0088be}.benefit{color:#26344b;font-weight:510}.end{display:flex;gap:10px;align-items:center;font-weight:480;letter-spacing:-.014em;font-variant-numeric:tabular-nums}.save,.x{height:42px;width:42px;border-radius:12px;color:#9ba8ba}.save:hover,.x:hover{background:#eef4ff;color:var(--blue)}.save.on{color:var(--blue)}.on svg{fill:currentColor}.total{margin:14px 2px;color:var(--muted);font-size:.89rem}.total button{margin-left:16px}.early{font-weight:610;color:#9d5c00}.gone{color:#748096}.applied{gap:10px;margin-bottom:16px}.applied button{display:flex;align-items:center;border-radius:8px;background:#e7efff;color:#285bcc;padding:5px 10px;font-size:.91rem;gap:6px}.applied button:last-child{padding-left:4px;background:none;color:#697890}
+footer{display:flex;gap:17px;flex-wrap:wrap;color:#748096;font-size:.84rem;padding:24px 0 35px;line-height:1.6}footer span:last-child{margin-left:auto}.muted,.explain{color:var(--muted)}.explain{margin-top:-12px}.empty{padding:70px 18px;text-align:center;color:var(--muted)}.empty h2{margin:14px 0 7px;color:var(--ink)}.empty svg,.empty button{margin:0 auto}.empty button{margin-top:22px}
+.summary{display:flex;padding:22px 24px;align-items:center}.summary button{text-align:left;border-right:1px solid var(--line);padding:0 4%;font-size:.93rem;color:var(--muted)}.summary strong{display:block;color:var(--ink);font-size:1.4rem;margin-top:3px}.summary button[aria-pressed=true] strong{color:var(--blue)}.summary p{margin-left:auto;text-align:right;color:#2465dc;font-weight:620}.summary p span{font-size:.91rem;font-weight:450;color:var(--muted)}
+
+body.locked{overflow:hidden}dialog{padding:0;border:0;color:var(--ink);max-height:88dvh;width:min(610px,94vw);border-radius:22px;box-shadow:0 18px 100px #161e3833;overscroll-behavior:contain}dialog::backdrop{background:#16223a63;backdrop-filter:blur(3px)}.modalPad{padding:25px 31px 30px}.modalTop{gap:12px;margin-bottom:12px}.modalTop .muted{font-size:.95rem}.modalTop .save,.modalTop h2{margin-right:0}.modalTop .save,.modalTop h2+.x{margin-left:auto}.x{margin-right:-8px;color:#4e5a70}.dtitle{font-size:1.48rem;margin:16px 0 4px}.detail .muted{word-break:keep-all}.facts{display:grid;grid-template-columns:80px auto;gap:12px 8px;background:#f4f7fc;border-radius:13px;padding:17px 19px;margin:21px 0;font-size:.96rem}.facts strong{color:var(--blue)}.facts dt{color:#606f87}.facts dd{font-weight:560}.facts .dd{margin-left:7px}.modalPad p,.tasks label{line-height:1.75;color:#3e4d62;word-break:keep-all;overflow-wrap:anywhere}.modalPad h3{margin:23px 0 7px}.modalPad p+p{margin-top:7px}.warn{font-weight:600;color:#bf5024!important}.tasks label{display:flex;align-items:flex-start;gap:10px;padding:5px 0;cursor:pointer}.tasks input{appearance:auto;accent-color:var(--blue);height:18px;width:18px;flex-shrink:0;margin:5px 0 0;cursor:pointer}.tasks input:checked+span{text-decoration:line-through;color:#6e7e96}#checkNum{color:var(--blue);font-size:.9rem;margin-left:5px}.storage{display:block;color:var(--muted);margin-top:10px;font-size:.83rem}.links{margin-top:24px;gap:8px;flex-wrap:wrap}.links a{flex-grow:1}.filterModal{width:min(470px,94vw)}fieldset{border:none;margin:18px 0;padding:0}legend{margin-bottom:7px;font-weight:640}fieldset label{position:relative;cursor:pointer;display:inline-block}fieldset input{position:absolute;opacity:0;width:1px}fieldset span{display:inline-block;font-size:.95rem;border:1px solid var(--line);color:var(--mid);border-radius:9px;padding:7px 12px;margin:3px 5px 3px 0}fieldset input:checked+span{background:#edf3ff;color:var(--blue);border-color:#8aaeff}fieldset input:focus-visible+span{outline:2px solid var(--blue)}.links .primary{flex:1}.companyBox details{padding:14px 0;color:var(--mid);line-height:1.85}.companyBox summary{cursor:pointer;color:var(--blue)}
+#toast{position:fixed;bottom:28px;left:50%;transform:translate(-50%,15px);background:#192a46;color:white;font-size:.94rem;opacity:0;pointer-events:none;transition:.2s;border-radius:12px;padding:12px 22px;max-width:92%;width:max-content;text-align:center}#toast.show{opacity:1;transform:translate(-50%,0)}
+.calHead{margin:24px 0;gap:16px;flex-wrap:wrap}.month{gap:8px}.month button:not(.outline){width:32px;height:38px;border-radius:7px}.month button:hover{background:#e6eef9}.month .outline{height:34px}.calGrid{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(320px,1fr);gap:20px;align-items:start}.monthCard{overflow:hidden}.days{display:grid;grid-template-columns:repeat(7,1fr)}.days strong{background:#f9fbfe;text-align:center;padding:13px 0;color:#687892;font-size:.94rem}.days button,.days>span{border-top:1px solid var(--line);border-right:1px solid #edf1f7;min-height:96px;padding:9px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:3px}.days button:nth-child(7n+1),.days strong:first-child{color:#ce5151}.days button:nth-child(7n),.days strong:nth-child(7){color:#3467d9;border-right:none}.days b{width:27px;height:27px;display:grid;place-items:center;font-weight:540}.days button.today b{background:var(--blue);color:white;border-radius:50%}.days button.picked,.days button:hover{background:#f2f7ff;box-shadow:inset 0 0 0 2px #6fa0ff}.days button span,.legend span,.evlist button div span{font-size:.86rem;font-weight:570;display:inline-flex;padding:2px 7px;margin:2px;border-radius:6px}.days button span{display:block}.pre{color:#a06100;background:#fff3db}.last{color:#774ac3;background:#f1ebfe}.apply{color:#215bce;background:#eaf2ff}.legend{border-top:1px solid var(--line);padding:15px 13px;gap:5px;justify-content:center}.agenda{overflow:hidden}.agendaTitle{border-bottom:1px solid var(--line);padding:19px 21px}.agendaTitle h2{font-size:1.1rem}.agendaTitle em{font-style:normal;color:var(--blue);margin-left:4px}.agendaTitle button{color:var(--blue);font-size:.92rem}.evlist{max-height:555px;overflow-y:auto}.evlist button{width:100%;display:block;text-align:left;padding:13px 20px;border-bottom:1px solid var(--line)}.evlist button:hover{background:#f7faff}.evlist button div{gap:7px;font-size:.89rem;color:var(--mid);margin-bottom:6px}.evlist .done{color:#66748b}.hint{font-size:.92rem;margin-top:18px}
+@media(max-width:1150px){
+.wrap{width:93%}.heroText{padding-left:25px}.heroText p{max-width:280px}.deadlines{padding-inline:21px}.deadlineRows button{gap:9px;font-size:.94rem}.highlights{gap:16px;grid-template-columns:minmax(0,1.57fr) minmax(340px,1fr)}.cats button{padding-inline:12px;font-size:.91rem}.actions,.cats{gap:6px}.search{width:190px}.grid,.bid .grid{padding-inline:18px;gap:10px}.grid{grid-template-columns:minmax(0,2fr) 95px minmax(0,1.2fr) 47px 158px 42px}.name{gap:11px}.name button{font-size:1rem}.end{gap:6px}.entry{font-size:.925rem}.dd{min-width:49px;padding:3px 5px}.bar{gap:52px}
+}
+@media(max-width:960px){
+.bar{gap:34px;height:68px}nav{gap:22px}nav a{font-size:.98rem}.company{font-size:.875rem;gap:6px}.highlights{grid-template-columns:1.25fr 1fr;gap:12px}.highlights>div{min-height:225px}.heroText{padding:21px 0 26px 21px;width:68%}.heroText h2{font-size:1.35rem}.heroText p{font-size:.94rem;max-width:220px}.heroText .primary{margin-top:17px;height:38px}.deadlines{padding:20px 17px 12px}.deadlineRows button{gap:8px}.nearName{white-space:normal;font-size:.9rem}.deadlineTitle h2{font-size:1.1rem}.nearDate{font-size:.86rem}.tools{align-items:stretch;flex-direction:column-reverse;gap:15px}.actions{gap:8px}.search{flex:1}.cats{gap:7px}.grid,.bid .grid{grid-template-columns:minmax(0,1.9fr) minmax(0,1.25fr) 60px 150px 38px;gap:8px}.bid .grid{grid-template-columns:minmax(0,1.75fr) minmax(0,1.15fr) 106px 150px 38px}.labels>div:nth-child(2),.entry .category,.bid .labels>div:nth-child(3),.bid .entry .benefit{display:none}.bid .grid{grid-template-columns:minmax(0,1fr) 70px 106px 150px 38px}.bid .labels>div:nth-child(2),.bid .entry .category{display:block}.name small{font-size:.82rem}.name button{font-size:.96rem}.name .tile{width:36px;height:36px}.name .tile svg{width:19px}.summary button{padding-inline:3%}.days button,.days>span{min-height:72px;padding:5px}.calGrid{grid-template-columns:1fr}.evlist{max-height:none}
+}
+@media(max-width:760px){
+.wrap{width:calc(100% - 36px)}.bar{height:auto;gap:0;flex-wrap:wrap;justify-content:space-between;padding-top:15px}.logo{font-size:1.38rem;gap:5px}.logo img{width:29px;height:29px}nav{width:100%;height:52px;order:3;justify-content:space-between;gap:0;margin-top:6px}nav a{font-size:.96rem}#savedCount:not(:empty){font-size:.75rem;margin-left:3px;padding:1px 4px}.company span:first-child{width:28px;height:28px}.company span:first-child svg{width:16px}main{padding-top:24px}.pageHead{margin-bottom:17px}h1{font-size:1.5rem}.stamp{font-size:.805rem;gap:5px}.stamp svg{width:14px}.highlights{grid-template-columns:1fr;gap:14px}.highlights>div{min-height:auto}#hero{min-height:212px}#hero img{width:40%;max-width:250px;right:1%}.heroText{padding:22px 0 26px 23px;width:65%}.heroText h2{font-size:1.34rem}.eyebrow{font-size:.88rem}.heroText p{max-width:258px}.heroText .primary{font-size:.89rem;min-width:90px}.dots{bottom:5px}.deadlineTitle{margin:0 0 5px}.deadlines{padding:13px 18px 7px}.deadlineRows button{min-height:46px;gap:10px}.deadlineTitle h2{font-size:1.02rem}.deadlineTitle h2 svg{width:19px}.nearName{font-size:.92rem}.dd{font-size:.83rem}.board{margin-top:23px}.cats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px 0 3px;max-width:100%}.cats button{height:36px;font-size:.875rem;padding:0 12px}.cats button:focus-visible{outline-offset:-3px}.tools{gap:11px;margin-bottom:11px}.search{min-width:0;width:0;padding:0 11px;gap:7px}.search input{font-size:1rem}.actions{gap:6px}.outline{padding-inline:11px}.export{width:40px}.labels{display:none}.sheet{border-radius:14px}.entry,.bid .entry{position:relative;display:flex;flex-wrap:wrap;gap:6px 12px;padding:17px 16px 16px;align-items:center}.name{width:100%;padding-right:30px;min-height:43px;gap:11px}.name .tile{width:39px;height:39px;border-radius:12px}.name button{font-size:1.01rem}.entry .save{position:absolute;right:6px;top:12px}.entry .benefit,.bid .entry .benefit{display:block;font-size:.905rem;color:var(--mid);margin:4px 0 0 50px;width:calc(100% - 50px)}.entry .category{display:block;margin-left:50px;color:#6c7890;font-size:.85rem}.bid .entry .category{margin:0;position:absolute;top:64px;left:11px;display:none}.bid .entry .region{margin-left:50px;font-size:.85rem}.bid .entry .region small{display:none}.bid .entry .region:before{content:"선행 ";color:var(--muted)}.bid .entry .end:before{content:"마감 ";color:var(--muted)}.entry .region{color:#657189;font-size:.85rem}.entry .end{font-size:.86rem;gap:5px;margin-left:auto}.entry .end .dd{font-size:.8rem;padding:1px 4px;min-width:42px}.summary{padding:15px;justify-content:space-evenly;flex-wrap:wrap;gap:13px}.summary button{flex:1;text-align:center;padding:0}.summary button:nth-child(3){border:0}.summary p{font-size:.9rem;text-align:center;margin:0;width:100%}.summary p span{font-size:.86rem}.summary strong{font-size:1.22rem}.explain{font-size:.91rem;margin-top:0}.calHead{margin:0 0 12px;gap:12px}.month{gap:4px}.month h2{font-size:1.08rem}.month .outline{margin-left:5px}.days button span{font-size:.76rem;padding:2px 3px;margin:1px 0}.days button,.days>span{padding:3px;font-size:.875rem;min-height:59px}.legend{gap:4px;padding:9px 5px}.legend span{font-size:.8rem}.days strong{font-size:.855rem;padding:10px 0}.calGrid{gap:14px}footer{gap:6px 13px;padding-top:20px}footer span:last-child{margin-left:0}dialog{max-width:94vw;max-height:92dvh}.modalPad{padding:18px 20px 24px}.facts{padding:14px;grid-template-columns:68px auto;font-size:.91rem}.modalTop{gap:7px}.dtitle{font-size:1.32rem}.links a{font-size:.88rem}.modalPad p,.tasks label{line-height:1.65}
+}
+@media(max-width:510px){
+#hero img{width:41%;right:-1.5%;top:7%}.heroText{padding-left:18px;width:66%}.heroText h2{font-size:clamp(1.08rem,4.7vw,1.34rem);margin-top:10px;word-break:keep-all}.heroText p{font-size:.89rem;width:94%;line-height:1.62}.heroText .primary{margin-top:16px}.heroText .eyebrow{font-size:.835rem}.days button span{font-size:0;display:inline-block;width:7px;height:7px;border-radius:50%;margin:1px}.days button .pre{background:#eba431}.days button .last{background:#a377ee}.days button .apply{background:#548dfd}.entry .end{margin-left:0}.entry .category{margin-right:-4px}.entry{gap:6px 9px}.entry .region{margin-right:auto}.entry .end .dd{font-size:.78rem}.bid .entry .end{margin-left:50px;width:100%}.bid .entry .region{margin-right:0}.bid .entry .category{display:inline-flex;position:static;margin-left:50px;margin-right:0}.bid .entry .category+.benefit{margin-left:0;flex:1;width:auto;margin-top:0}.summary button{font-size:.85rem}.modalPad .links{flex-wrap:wrap}.links a{flex-basis:40%}.companyBox .facts{grid-template-columns:60px auto}
+}
+@media(max-width:410px){.entry:not(.bid .entry) .end{width:100%;margin-left:50px}.actions{gap:5px}.nearDate{font-size:.8rem}.deadlineRows button{gap:8px}.nearName{font-size:.875rem}.deadlineTitle h2{gap:6px}nav a{font-size:.89rem}.pageHead .stamp{font-size:.77rem}.wrap{width:calc(100% - 28px)}.company{font-size:.835rem}}
+
+@media(min-width:511px) and (max-width:760px){.bid .entry .category{display:block;position:static;margin:4px 0 0 50px}.bid .entry .benefit{width:auto;margin:4px 0 0;flex:1 1 calc(100% - 140px)}.bid .entry .region{margin-right:auto}}
+@media(max-width:760px){.cats button{height:38px}.entry .region{white-space:nowrap}.nearName{overflow:visible}.grid.entry{overflow-wrap:anywhere}.bid .entry .category{padding:0}.bid .entry .status{font-size:.83rem}}
+@media(max-width:510px){.board .cats{display:flex;flex-wrap:wrap;gap:6px}.board .cats button{font-size:.855rem;height:34px;padding:0 10px}#hero img{object-position:center 55%}.heroText h2{font-weight:745}.calGrid>*{min-width:0}.days button{align-items:center}.end{flex-wrap:wrap}.facts dd{overflow-wrap:anywhere}}
+
+@media(max-width:950px) and (min-width:761px){.summary button{padding:0 2%}.summary p span{font-size:.86rem}} @media(max-width:760px){.summary button{white-space:nowrap}.summary{gap:6px;padding:16px 9px}.summary p{margin-top:6px}.board .cats button{flex-shrink:0}.board .tools{min-width:0}.board .cats{width:100%}.entry .end{overflow-wrap:normal}} @media(max-width:383px){.summary button{font-size:.8rem}.pageHead h1{font-size:1.23rem}.pageHead{gap:6px}.stamp svg{display:none}}
+</style>
+
+
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#support" aria-label="비담 지원사업 홈"><img src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2040%2040%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22a%22%20x2%3D%22.8%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23538bff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23194ae9%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cpath%20fill%3D%22url(%23a)%22%20fill-rule%3D%22evenodd%22%20d%3D%22M4%209C4%205.7%206.7%203%2010%203H24C34%203%2037%2014%2030%2019C40%2023%2036%2037%2025%2037H4ZM13%2010V17L22%2014C25%2013%2024%2010%2021%2010ZM13%2024V30H23C28%2030%2028%2022%2023%2022Z%22%2F%3E%3Cpath%20fill%3D%22%238cbcff%22%20d%3D%22M4%2021.4L13%2018V24L4%2027.6Z%22%2F%3E%3C%2Fsvg%3E%0D%0A" alt="" width="36" height="36">비담</a>
+<nav aria-label="주요 메뉴">
+<a href="#support">지원사업</a><a href="#bids">입찰·계약</a><a href="#calendar">마감 달력</a><a href="#saved">관심 목록<span id="savedCount"></span></a>
+</nav>
+<button class="company" data-action="company"><span data-icon="info"></span>이용 안내<span data-icon="down"></span></button>
+</div></header>
+<main id="main" class="wrap"></main>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div role="status" id="toast"></div>
+<noscript>이 페이지는 검색과 달력 표시를 위해 자바스크립트가 필요합니다.</noscript>
+<script>
+const asOf='2026-12-14';
+const all=[
+ {
+  "id": "energy",
+  "icon": "bolt",
+  "tone": "amber",
+  "title": "부산 소상공인 에너지바우처",
+  "org": "부산광역시",
+  "cat": "지원금·바우처",
+  "area": "부산",
+  "benefit": "동백전 20만 원",
+  "end": "2026-12-31",
+  "intro": "전기·수도 요금, 차량 연료비 등에 쓸 수 있는 동백전 정책지원금 20만 원을 지급합니다. 12월 14일 연장 공고에 따라 접수 기한이 변경됐습니다.",
+  "fit": "2026년 8월 31일까지 개업하고 부산에서 영업 중인 소상공인이 대상입니다. 2025년 또는 2026년 연 매출이 0원 초과 3억 원 이하여야 합니다. 사업자등록증의 개업일과 사업장 소재지를 기준으로 확인하세요.",
+  "steps": [
+   "사업자등록증의 개업일과 부산 사업장 주소 대조",
+   "국세청 매출 신고액과 소상공인 자격 확인",
+   "동백전 앱에서 본인 또는 법인 인증과 신청 경로 확인"
+  ],
+  "contact": "부산시 에너지바우처 민원센터 1551-5301",
+  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128377",
+  "extra": [
+   "동백전 신청 안내",
+   "https://bsbsc.kr/posting/481"
+  ]
+ },
+ {
+  "id": "fund",
+  "icon": "bank",
+  "tone": "blue",
+  "title": "장애인기업지원자금",
+  "org": "소상공인시장진흥공단",
+  "cat": "금융·보증",
+  "area": "전국",
+  "benefit": "최대 1억 원 · 연 2% 고정",
+  "term": "회차별 확인",
+  "intro": "장애인 소상공인의 경영에 필요한 자금을 빌려주는 정책융자입니다. 한도와 금리는 장애인기업종합지원센터의 제도 안내 기준입니다. 실제 한도와 상환 기간은 접수 회차별 공고와 심사에 따라 달라질 수 있습니다.",
+  "fit": "장애인기업 확인서 등 해당 자격과 소상공인 요건을 갖춰야 합니다. 주업종이 융자 제외 업종에 해당하는지 확인하고, 접수 일정과 자금 잔여 한도는 공단에 문의하세요.",
+  "steps": [
+   "유효한 장애인기업·소상공인 확인서 준비",
+   "업종별 매출 자료와 사업자등록증으로 주된 업종 확인",
+   "정책자금 사이트에서 대리대출 접수 일정과 상환 조건 확인"
+  ],
+  "contact": "중소기업 통합콜센터 1357",
+  "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072683&cbIdx=310",
+  "extra": [
+   "소상공인 정책자금",
+   "https://ols.semas.or.kr/"
+  ],
+  "more": [
+   "금리·한도 안내",
+   "https://www.debc.or.kr/cms/view.do?menuNo=130"
+  ]
+ },
+ {
+  "id": "busanfund",
+  "icon": "wallet",
+  "tone": "mint",
+  "title": "부산 중소기업·소상공인 자금 지원",
+  "org": "부산경제진흥원",
+  "cat": "금융·보증",
+  "area": "부산",
+  "benefit": "이자 지원·융자·특례보증",
+  "term": "예산 소진 시",
+  "intro": "부산시 자금지원계획에 따라 대출 이자의 일부를 보전하거나 저금리 융자, 경영위기 기업 대상 특례보증을 제공합니다. 상품에 따라 접수처와 지원 한도가 다릅니다.",
+  "fit": "부산 사업장의 소재지 기준일과 주업종 요건은 자금별로 다릅니다. 접수처에서 잔여 예산과 중복 융자 제한을 확인하세요.",
+  "steps": [
+   "사업자등록증과 최신 사업장 소재지 증빙 준비",
+   "필요한 운전자금과 기존 대출·보증 현황 정리",
+   "부산경제진흥원에 대상 자금과 잔여 한도 문의"
+  ],
+  "contact": "부산경제진흥원 051-728-8046",
+  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126643",
+  "extra": [
+   "부산시 자금지원",
+   "https://capital.bepa.kr/"
+  ]
+ },
+ {
+  "id": "legal",
+  "icon": "scale",
+  "tone": "purple",
+  "title": "소상공인 법률서비스 지원",
+  "org": "부산광역시 소상공인활력증진센터",
+  "cat": "경영·교육",
+  "area": "부산",
+  "benefit": "법률·세무·노무 상담",
+  "end": "2026-12-31",
+  "time": "12:00",
+  "intro": "상가 임대차, 상거래, 불공정 거래, 세무·노무 등 영업 중 겪는 문제를 온라인이나 예약제 전화·방문 상담으로 다룹니다.",
+  "fit": "계약서를 검토하려면 문제가 되는 조항과 거래 경위를 정리해 두세요. 통합 공고의 접수 마감과 실제 상담 가능일은 다를 수 있습니다.",
+  "steps": [
+   "검토할 계약 조항과 거래 경위 정리",
+   "연락처 등 불필요한 개인정보를 가린 자료 준비",
+   "센터에서 상담 방식과 예약 가능일 확인"
+  ],
+  "contact": "부산광역시 소상공인활력증진센터 법률상담",
+  "url": "https://bsbsc.kr/counsel/introduce",
+  "extra": [
+   "접수 일정",
+   "https://bsbsc.kr/posting"
+  ]
+ },
+ {
+  "id": "doctor",
+  "icon": "briefcase",
+  "tone": "sky",
+  "title": "현장애로지원 기술닥터제",
+  "org": "부산테크노파크",
+  "cat": "경영·교육",
+  "area": "부산",
+  "benefit": "1대1 맞춤 컨설팅",
+  "end": "2026-12-31",
+  "time": "16:00",
+  "intro": "기술이나 경영상 어려움이 있는 부산 중소기업에 기초상담을 거쳐 전문가의 현장 컨설팅을 제공합니다. 기업용 신청서를 작성하고 제출 서류를 PDF로 보내는 방식입니다.",
+  "fit": "부산 소재 중소기업이 대상입니다. 제품 개발이나 업무 과정에서 겪은 문제와 기대하는 개선 효과를 구체적으로 작성하세요.",
+  "steps": [
+   "해결할 문제와 개선 목표를 한 장으로 정리",
+   "공고의 기업용 신청서와 첨부서류를 PDF로 준비",
+   "원스톱기업지원팀에 접수 가능 여부와 제출 방법 확인"
+  ],
+  "contact": "부산테크노파크 051-320-3542 · abc@btp.or.kr",
+  "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?board_seq=9581823&mCode=MN013&mgr_seq=16&mode=view&page=2",
+  "extra": [
+   "기업마당 공고",
+   "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121782"
+  ]
+ },
+ {
+  "id": "insurance",
+  "icon": "shield",
+  "tone": "mint",
+  "title": "부산 소상공인 고용·산재보험료 지원",
+  "org": "부산경제진흥원",
+  "cat": "지원금·바우처",
+  "area": "부산",
+  "benefit": "고용 최대 30% · 산재 최대 50%",
+  "term": "예산 소진 시",
+  "intro": "부산 소상공인이 실제 낸 자영업자 고용보험료와 중소기업 사업주 산재보험료의 일부를 등급별로 최대 5년간 환급합니다.",
+  "fit": "자영업자 고용보험과 중소기업 사업주 산재보험 중 어느 보험에 가입했는지 확인하세요. 대표자 자격과 납부 등급별 환급액은 각 접수처에서 안내합니다. 정부 지원은 별도 신청합니다.",
+  "steps": [
+   "근로복지공단에서 대표자 보험 가입 형태와 등급 확인",
+   "보험료 납부내역과 사업자등록증 준비",
+   "부산시 전용 사이트에서 예산 잔액과 지급 대상 확인"
+  ],
+  "contact": "부산시 사업 문의 1833-3665 · 근로복지공단 1588-0075",
+  "url": "https://www.gybsbsc.kr/overview",
+  "extra": [
+   "전용 사이트",
+   "https://www.gybsbsc.kr/index"
+  ]
+ },
+ {
+  "id": "yellow",
+  "icon": "umbrella",
+  "tone": "amber",
+  "title": "노란우산공제 가입장려금",
+  "org": "부산광역시 · 중소기업중앙회",
+  "cat": "지원금·바우처",
+  "area": "부산",
+  "benefit": "월 2만 원 · 최대 24만 원",
+  "term": "신규 가입 시",
+  "intro": "부산시가 노란우산공제 가입을 장려하기 위해 월 2만 원씩 최대 12회 지원하는 사업입니다. 가입과 납입에 연계해 적립됩니다.",
+  "fit": "법인 대표자의 신규 가입 가능 여부, 매출 기준과 예산 잔액을 가입 전에 확인하세요. 가입장려금은 기존 가입 이력에 따라 제한될 수 있습니다.",
+  "steps": [
+   "대표자의 기존 노란우산 가입 이력 확인",
+   "부산 사업장과 매출 증명자료 준비",
+   "가입장려금 신청 가능 기간과 납부 조건 문의"
+  ],
+  "contact": "노란우산 고객센터 1666-9988",
+  "url": "https://www.busan.go.kr/depart/ecnmsmileproject",
+  "extra": [
+   "노란우산",
+   "https://www.8899.or.kr/"
+  ]
+ },
+ {
+  "id": "iso",
+  "icon": "award",
+  "tone": "purple",
+  "title": "중소기업 ISO 인증 지원",
+  "org": "부산경제진흥원",
+  "cat": "경영·교육",
+  "area": "부산",
+  "benefit": "인증 취득·심사원 교육",
+  "end": "2026-12-24",
+  "intro": "부산의 중소기업과 소상공인이 품질경영, 환경경영, 안전보건경영 분야의 ISO 인증을 취득하거나 인증 심사원 양성과정에 참여하도록 지원합니다.",
+  "fit": "거래처가 요구하는 인증과 적용 범위를 먼저 확인하세요. 심사 비용과 인증 취득 후 사후관리 비용을 나누어 비교하면 좋습니다.",
+  "steps": [
+   "목표 거래처의 요구 인증 확인",
+   "인증 종류별 자부담과 사후 심사비 문의",
+   "공고 첨부 엑셀 신청서와 증빙 준비"
+  ],
+  "contact": "부산경제진흥원 051-600-1733 · eunkyoung.kwon@mce.re.kr",
+  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118467"
+ },
+ {
+  "id": "edu",
+  "icon": "cap",
+  "tone": "blue",
+  "title": "소상공인 통합교육",
+  "org": "부산광역시 소상공인활력증진센터",
+  "cat": "경영·교육",
+  "area": "부산",
+  "benefit": "경영·마케팅 실무 교육",
+  "end": "2026-12-31",
+  "time": "12:59",
+  "intro": "부산 소상공인과 예비창업자가 경영과 마케팅 실무를 배우는 교육입니다. 통합 공고의 접수 기간과 개별 강좌의 모집 일정이 다릅니다.",
+  "fit": "개별 강좌의 모집 기간과 남은 정원은 과정별로 확인하세요. 통합교육 공고의 마감 전에 일부 강좌의 접수가 끝날 수 있습니다.",
+  "steps": [
+   "교육 목록에서 과정별 일시와 장소 확인",
+   "대표자 수강 가능 여부와 잔여 정원 확인",
+   "참여할 과정의 신청 양식 준비"
+  ],
+  "contact": "부산광역시 소상공인활력증진센터",
+  "url": "https://bsbsc.kr/business/22/",
+  "extra": [
+   "접수 일정",
+   "https://bsbsc.kr/posting"
+  ]
+ },
+ {
+  "id": "govinsurance",
+  "icon": "shield",
+  "tone": "blue",
+  "title": "소상공인 고용보험료 지원",
+  "org": "소상공인시장진흥공단",
+  "cat": "지원금·바우처",
+  "area": "전국",
+  "benefit": "납부액의 50~80% 환급",
+  "term": "예산 소진 시",
+  "intro": "자영업자 고용보험에 가입한 소상공인 사업주의 납부 보험료를 등급별로 50~80%씩 최대 5년간 환급하는 정부 사업입니다.",
+  "fit": "부산시 고용·산재보험료 지원과 신청 창구가 다릅니다. 사업주 가입 자격과 현재 등급을 확인하고 두 사업을 함께 신청할 때의 실제 환급액을 문의하세요.",
+  "steps": [
+   "대표자 고용보험 가입 여부와 납부내역 확인",
+   "신규 가입자는 근로복지공단 토탈서비스 확인",
+   "기존 가입자는 소상공인24의 지원 접수 상태 확인"
+  ],
+  "contact": "중소기업 통합콜센터 1357 · 근로복지공단 1588-0075",
+  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117022",
+  "extra": [
+   "소상공인24",
+   "https://www.sbiz24.kr/"
+  ]
+ },
+ {
+  "id": "guarantee",
+  "icon": "guard",
+  "tone": "sky",
+  "title": "장애인기업 특례보증",
+  "org": "지역신용보증재단",
+  "cat": "금융·보증",
+  "area": "전국",
+  "benefit": "보증료 연 0.7% 안내",
+  "term": "재단 문의",
+  "intro": "장애인기업종합지원센터에서 안내하는 신용보증 상품입니다. 같은 기업의 재단보증금액이 2천만 원 이하이면 전액보증, 초과하면 90% 부분보증으로 안내됩니다.",
+  "fit": "지역신용보증재단에 확인서 유효기간과 기존 보증 잔액을 알려주고 적용 금리와 조건을 확인하세요. 보증비율과 실제 대출 승인액은 다를 수 있습니다.",
+  "steps": [
+   "장애인기업 확인서의 유효기간 확인",
+   "기존 신용보증 잔액과 필요한 자금 규모 정리",
+   "부산신용보증재단에 접수 여부와 실제 보증료 문의"
+  ],
+  "contact": "부산신용보증재단",
+  "url": "https://www.debc.or.kr/cms/view.do?menuNo=130",
+  "extra": [
+   "부산신용보증재단",
+   "https://www.busansinbo.or.kr/"
+  ]
+ },
+ {
+  "id": "market",
+  "icon": "shop",
+  "tone": "mint",
+  "title": "장애인기업 공공입찰 판로지원시스템",
+  "org": "장애인기업종합지원센터",
+  "cat": "판로·조달",
+  "area": "전국",
+  "benefit": "맞춤 입찰·낙찰 정보",
+  "term": "연중 수시",
+  "intro": "장애인기업 확인서를 발급받은 기업이 회원 승인을 거쳐 전국 발주처의 물품·용역 정보와 정정·취소 내역을 확인할 수 있습니다.",
+  "fit": "나라장터 등록과 판로지원시스템 회원 승인은 각각 진행합니다. 물품·용역 유형과 지역 제한을 나누어 검색하면 참여 가능한 공고를 찾기 쉽습니다.",
+  "steps": [
+   "최신 사업자등록증과 장애인기업 확인서 준비",
+   "판로지원시스템 가입·이용 승인 여부 확인",
+   "부산 제한과 전국 공고에 각각 업무별 검색어 설정"
+  ],
+  "contact": "장애인기업종합지원센터 기업성장부",
+  "url": "https://www.debc.or.kr/cms/view.do?menuNo=233",
+  "extra": [
+   "판로지원서비스",
+   "https://biz.bidman.co.kr/"
+  ]
+ },
+ {
+  "id": "purchase",
+  "icon": "briefcase",
+  "tone": "blue",
+  "title": "장애인기업 제품 공공구매 우대",
+  "org": "장애인기업종합지원센터",
+  "cat": "판로·조달",
+  "area": "전국",
+  "benefit": "우선구매·수의계약 제도",
+  "term": "제도 안내",
+  "intro": "공공기관의 장애인기업 제품 구매목표는 1%입니다. 요건을 갖추면 1억 원 이하 범위에서 소액 수의계약을 검토할 수 있습니다. 금액과 적용 법령에 따라 복수 견적이 필요합니다.",
+  "fit": "직접 수행하는 용역과 타사 완제품 유통을 구분하세요. 단순 유통품이 장애인기업 제품 구매실적으로 인정되는지는 발주기관에 확인해야 합니다.",
+  "steps": [
+   "SMPP에서 기업 주소와 확인서 정보 대조",
+   "직접 수행 용역과 공급물품을 분리해 소개서 준비",
+   "발주기관별 견적 수, 업종, 직접생산 조건 확인"
+  ],
+  "contact": "발주기관 계약 담당 부서",
+  "url": "https://www.debc.or.kr/cms/view.do?menuNo=130",
+  "extra": [
+   "공공구매종합정보망",
+   "https://www.smpp.go.kr/"
+  ]
+ },
+ {
+  "id": "consult",
+  "icon": "cap",
+  "tone": "purple",
+  "title": "장애인기업 공공판로 컨설팅",
+  "org": "장애인기업종합지원센터",
+  "cat": "판로·조달",
+  "area": "전국",
+  "benefit": "조달시장 진입 컨설팅",
+  "end": "2026-06-18",
+  "closed": true,
+  "intro": "센터 공고 제26-56호는 장애인기업 96개사를 대상으로 공공조달 시장 진입을 지원했습니다. 6월 18일 기준 모집이 마감됐습니다.",
+  "fit": "이번 모집은 종료됐습니다. 다음 회차에서 신청 자격과 지원 종료일까지 확인서 유효기간을 확인하세요.",
+  "steps": [
+   "다음 모집 공고 게시 여부 확인",
+   "신청부터 지원 종료일까지 확인서 유효기간 확인",
+   "공급품목별 등록 상태와 컨설팅 질문 정리"
+  ],
+  "contact": "장애인기업종합지원센터 02-2039-3097",
+  "url": "https://www.debc.or.kr/cop/bbs/selectBoardArticle.do?bbsId=BIZ_PBANC_BBS&nttId=1945"
+ },
+ {
+  "id": "R26BK01882999-000",
+  "title": "창립기념일 기념품 구매",
+  "org": "한국거래소",
+  "area": "전국",
+  "benefit": "상한 350,000,000원",
+  "pre": "2026-12-15",
+  "pt": "14:00",
+  "preText": "부산 본사 서류 도착 및 보증",
+  "end": "2026-12-16",
+  "time": "14:00",
+  "intro": "기념품 조달과 개별 배송을 포함합니다. 부산 본사에 먼저 등록한 뒤 서울에서 규격 및 가격을 제출하는 일정입니다.",
+  "fit": "입찰보증과 제조사 서류, 지역별 배송 및 수리 역량을 확인하세요. 두 장소의 서류 접수 시간이 다릅니다.",
+  "steps": [
+   "제조사 증빙과 보증금 확인",
+   "부산 제출 및 서울 방문 일정 확보",
+   "개별 배송·수리비 포함 원가 계산"
+  ],
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882999&bidPbancOrd=000",
+  "extra": [
+   "공고문 내려받기",
+   "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882999&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=01"
+  ],
+  "cat": "물품 공급",
+  "bid": true,
+  "icon": "box",
+  "tone": "blue",
+  "kind": "물품"
+ },
+ {
+  "id": "R26BK01886581-000",
+  "title": "판교 창업존 운영관리 용역",
+  "org": "경기창조경제혁신센터",
+  "area": "전국",
+  "benefit": "예산 144,410,000원",
+  "pre": "2026-12-17",
+  "preText": "기타자유업종 등록 · 시각 미기재",
+  "end": "2026-12-18",
+  "time": "10:00",
+  "intro": "성남 판교의 창업 공간을 운영·관리하는 용역입니다. 제안서 제출은 담당자와 사전 연락 후 현장을 방문하는 방식입니다.",
+  "fit": "기타자유업종 9999 등록과 현장 인력 3명의 고용승계, 대체근무 계획이 필요합니다. 방문 접수처와 서류 제출 일정을 확인하세요.",
+  "steps": [
+   "등록증에서 9999 업종 확인",
+   "고용승계·대체근무와 운영비 산정",
+   "방문 제출 일정 및 서류 확인"
+  ],
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01886581&bidPbancOrd=000",
+  "extra": [
+   "공고문 내려받기",
+   "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886581&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=03"
+  ],
+  "cat": "일반용역",
+  "bid": true,
+  "icon": "briefcase",
+  "tone": "purple",
+  "kind": "용역"
+ },
+ {
+  "id": "R26BK01896175-000",
+  "title": "세정제·방향제 연간 단가계약",
+  "org": "충북대학교병원",
+  "area": "전국",
+  "benefit": "배정 14,829,600원",
+  "pre": "2026-12-17",
+  "pt": "18:00",
+  "preText": "참가등록 및 입찰보증금 납부",
+  "end": "2026-12-18",
+  "time": "12:00",
+  "intro": "청주 병원에 세정제와 방향제를 공급하며 기기 324대의 설치와 유지관리까지 맡는 계약입니다. 기초 단가합계는 8,150원입니다.",
+  "fit": "청주 현장에 정기적으로 방문할 때 발생하는 유지비와 교통비를 포함해 산정하세요. 제품 인증과 설치 기기 확보 여부도 확인해야 합니다.",
+  "steps": [
+   "인증 제품과 설치기기 324대 견적 확보",
+   "월별 교체·철거와 청주 출장비 산정",
+   "입찰참가등록과 보증서 또는 보증금 준비"
+  ],
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01896175&bidPbancOrd=000",
+  "extra": [
+   "공고문 내려받기",
+   "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896175&bidPbancOrd=000&fileSeq=1&fileType=&prcmBsneSeCd=01"
+  ],
+  "cat": "물품 공급",
+  "bid": true,
+  "icon": "box",
+  "tone": "blue",
+  "kind": "물품"
+ },
+ {
+  "id": "R26BK01893942-000",
+  "title": "복사용지 생산용 원지 구매",
+  "org": "반석복지재단 동행과나눔",
+  "area": "전국",
+  "benefit": "기초 287,900,000원",
+  "pre": "2026-12-17",
+  "pt": "18:00",
+  "preText": "원지 3개 품목 등록",
+  "end": "2026-12-18",
+  "time": "12:00",
+  "intro": "부산 기장으로 원지 6종을 공급하는 민간 복지법인 계약입니다. 완제품 복사용지와 다른 원자재를 취급하며 본점 제한은 최종 확인이 필요합니다.",
+  "fit": "일반 복사용지와 구분해 원지 세부품명 1411150901·1411151101·1412199901 등록을 확인하세요. 신용과 납품실적 증빙, 심사기준은 발주처와 대조하세요.",
+  "steps": [
+   "세 품목의 제조·공급 등록 확인",
+   "제지 공급망과 상하차·운송비 검토",
+   "실적·신용 서류와 심사기준 확인"
+  ],
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01893942&bidPbancOrd=000",
+  "extra": [
+   "공고문 내려받기",
+   "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01893942&bidPbancOrd=000&fileSeq=1&fileType=&prcmBsneSeCd=01"
+  ],
+  "cat": "물품 공급",
+  "bid": true,
+  "icon": "box",
+  "tone": "blue",
+  "kind": "물품"
+ },
+ {
+  "id": "R26BK01890602-000",
+  "title": "상반기 전산소모품 단가계약",
+  "org": "부산지방법원",
+  "area": "부산",
+  "benefit": "배정 77,874,500원",
+  "pre": "2026-12-20",
+  "pt": "18:00",
+  "preText": "정품토너·드럼 두 품목 등록",
+  "end": "2026-12-21",
+  "time": "14:00",
+  "intro": "2027년 상반기 법원과 등기국에 정품 토너·드럼 6종을 나누어 납품합니다. 기초 단가합계는 2,019,650원입니다.",
+  "fit": "2026년 12월 8일부터 등기상 부산 본점을 유지해야 합니다. 정품토너 4410310302와 정품드럼 4410310901의 공급 등록을 각각 확인하세요.",
+  "steps": [
+   "공급물품 2개 코드와 소기업 확인서 대조",
+   "캐논코리아·신도리코·삼성전자의 낙찰 후 5일 내 공급확약서 발급 가능 여부 확인",
+   "6종 매입가와 긴급 납품 가능 일정 계산"
+  ],
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01890602&bidPbancOrd=000",
+  "extra": [
+   "공고문 내려받기",
+   "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01890602&bidPbancOrd=000&fileSeq=7&fileType=&prcmBsneSeCd=01"
+  ],
+  "cat": "물품 공급",
+  "bid": true,
+  "icon": "box",
+  "tone": "blue",
+  "kind": "물품"
+ },
+ {
+  "id": "R26BK01890877-000",
+  "title": "정보통신설비 수선자재 구매",
+  "org": "부산광역시의료원",
+  "area": "부산",
+  "benefit": "배정 4,915,466원",
+  "pre": "2026-12-14",
+  "pt": "18:00",
+  "preText": "입찰참가등록",
+  "end": "2026-12-15",
+  "time": "10:00",
+  "intro": "정보통신설비 수선자재 63종을 일괄 조달합니다. 전자 화면의 마감과 공고문 시각이 달라 더 이른 10시를 표시했습니다.",
+  "fit": "나라장터 등록 시각이 선행기한 이내인지 확인하세요. 전 품목 직접납품과 물류회계과 방문 제출이 가능한지 점검해야 합니다.",
+  "steps": [
+   "등록 완료 시각 대조",
+   "63종 규격과 직접납품 가능 여부 대조",
+   "방문 서류와 마감 시각을 기관에 재확인"
+  ],
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01890877&bidPbancOrd=000",
+  "extra": [
+   "공고문 내려받기",
+   "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01890877&bidPbancOrd=000&fileSeq=4&fileType=&prcmBsneSeCd=01"
+  ],
+  "cat": "물품 공급",
+  "bid": true,
+  "icon": "box",
+  "tone": "blue",
+  "kind": "물품"
+ },
+ {
+  "id": "R26BK01874838-000",
+  "title": "연구자지원단 업무 지원 용역",
+  "org": "한국연구재단",
+  "area": "전국",
+  "benefit": "사업비 149,990,000원",
+  "pre": "2026-12-14",
+  "pt": "18:00",
+  "preText": "9999 또는 9901 업종 등록",
+  "end": "2026-12-15",
+  "time": "11:00",
+  "intro": "연구자 상담과 행사 등 운영을 지원하는 긴급 용역입니다. 제안서를 먼저 제출한 뒤 전자 가격입찰 절차를 진행합니다.",
+  "fit": "등록기한과 제안서 제출 순서를 확인하고 한국어·영어 상담 인력과 행사·비상대응 계획을 준비하세요.",
+  "steps": [
+   "해당 업종의 등록 완료 시각 확인",
+   "상담·행사 인력과 비상대응 체계 검토",
+   "제안서와 전자입찰의 제출 순서 확인"
+  ],
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874838&bidPbancOrd=000",
+  "extra": [
+   "공고문 내려받기",
+   "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01874838&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=03"
+  ],
+  "cat": "일반용역",
+  "bid": true,
+  "icon": "briefcase",
+  "tone": "purple",
+  "kind": "용역"
+ },
+ {
+  "id": "R26BK01893378-000",
+  "title": "전기설비 수선자재 구매",
+  "org": "부산광역시의료원",
+  "area": "부산",
+  "benefit": "배정 19,291,735원",
+  "pre": "2026-12-14",
+  "pt": "18:00",
+  "preText": "입찰참가등록",
+  "end": "2026-12-15",
+  "time": "14:00",
+  "intro": "건전지 등 전기설비 수선자재 107종에 대한 연간 단가계약입니다. 지정 납품처로 공급해야 합니다.",
+  "fit": "등록 시각과 107종 전체의 조달 가능 여부를 확인하세요. 주문일로부터 납품기한을 맞출 수 있도록 품목별 재고와 배송 일정을 점검하세요.",
+  "steps": [
+   "등록 완료 시각과 부산 본점 조건 대조",
+   "107종별 구매처와 5일 내 납기 검토",
+   "물류회계과 방문 제출 준비"
+  ],
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01893378&bidPbancOrd=000",
+  "extra": [
+   "공고문 내려받기",
+   "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01893378&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=01"
+  ],
+  "cat": "물품 공급",
+  "bid": true,
+  "icon": "box",
+  "tone": "blue",
+  "kind": "물품"
+ }
+];
+const programs=all.filter(x=>!x.bid),bids=all.filter(x=>x.bid),categories=[...new Set(programs.map(x=>x.cat))];
+
+'use strict';
+const icons={
+ info:'<circle cx="12" cy="12" r="9.3"/><path d="M12 11v5m0-9v.3"/>',
+ building:'<rect x="4" y="3" width="13" height="18" rx="2"/><path d="M17 9h2q2 0 2 2v10h-5M8 7h1m3 0h1M8 11h1m3 0h1M8 15h1m3 0h1M10 21v-2"/>',
+ down:'<path d="m6 9 6 6 6-6"/>',
+ bookmark:'<path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.6L5 21Z"/>',
+ search:'<circle cx="10.75" cy="10.75" r="7.3"/><path d="m16.25 16.25 4.5 4.5"/>',
+ filter:'<path d="M3 7h5m4 0h9M3 17h9m4 0h5"/><circle cx="10" cy="7" r="2.2"/><circle cx="14" cy="17" r="2.2"/>',
+ calendar:'<rect x="3" y="5" width="18" height="16" rx="2.6"/><path d="M7.5 3v4M16.5 3v4M3 10h18M8 14h.1m4 0h.1m4 0h.1M8 17.5h.1m4 0h.1"/>',
+ clock:'<circle cx="12" cy="12" r="9"/><path d="M12 6.5v5.7l3.6 2.1"/>',
+ download:'<path d="M4 16v3q0 2 2 2h12q2 0 2-2v-3M12 3v12m-5-5 5 5 5-5"/>',
+ sparkle:'<path fill="currentColor" stroke="none" d="M9 2Q10 11 18 12Q10 13 9 22Q8 13 0 12Q8 11 9 2M19 0Q19.5 5 24 5Q19.5 5.5 19 10Q18.5 5.5 14 5Q18.5 5 19 0M19 15Q19.5 18 23 19Q19.5 19.5 19 23Q18 19.5 15 19Q18.5 18 19 15"/>',
+ close:'<path d="m6 6 12 12M6 18 18 6"/>',
+ bolt:'<path d="M14 2 4 14h7l-1 8 10-12h-7Z"/>',
+ bank:'<path d="M2 9h20L12 3 2 9Zm3 3v6m4.7-6v6m4.6-6v6m4.7-6v6M3 21h18"/>',
+ wallet:'<rect x="3" y="6" width="18" height="14" rx="3"/><path d="m6 6 10-3q2-.5 2 3m3 5h-5a2 2 0 0 0 0 4h5"/>',
+ scale:'<path d="M12 3v17m-4 1h8M4 7l8-2 8 2M5 7l-3 8h6L5 7Zm14 0-3 8h6l-3-8ZM2 15q3 4 6 0m8 0q3 4 6 0"/>',
+ award:'<circle cx="12" cy="9" r="6.5"/><path d="M8 14 6 22l6-3 6 3-2-8M9.5 9l2 2 3.2-3.5"/>',
+ briefcase:'<rect x="2.5" y="7" width="19" height="14" rx="2.5"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M3 12q9 4 18 0m-9 1v3"/>',
+ shield:'<path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5Zm-4 10 3 3 5-6"/>',
+ guard:'<path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5Z M12 8v8m-4-4h8"/>',
+ umbrella:'<path d="M2 13a10 10 0 0 1 20 0ZM12 13v6q0 4-4 2M12 3Q8 5 8 13m4-10q4 2 4 10"/>',
+ cap:'<path d="m1.5 9 10.5-5 10.5 5-10.5 5Z M6 11v6q6 5 12 0v-6m4-2v7"/>',
+ shop:'<path d="M4 12v9h16v-9M5 3h14l3 7q-2 5-6 1-4 4-8 0-4 4-6-1Zm4 18v-5h6v5"/>',
+ box:'<path d="M12 2 3 7v10l9 5 9-5V7Zm0 20V12L3 7m9 5 9-5M7 5l9 5"/>',
+ check:'<path d="m4 12 5 5L20 6"/>',
+ left:'<path d="m15 5-7 7 7 7"/>',right:'<path d="m9 5 7 7-7 7"/>',
+ list:'<path d="M9 5h12M9 12h12M9 19h12M3 5h1M3 12h1M3 19h1"/>',
+ reset:'<path d="M3 10a9 9 0 1 1 1 7M3 4v6h6"/>'
+};
+const icon=(name,s=20)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${icons[name]}</svg>`;
+const $=id=>document.getElementById(id),act=(s)=>document.querySelector(s);
+const modal=$('modal'),main=$('main');
+document.querySelectorAll('[data-icon]').forEach(el=>el.innerHTML=icon(el.dataset.icon,el.dataset.icon==='down'?16:18));
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let storageOK=true;
+function read(){try{return JSON.parse(localStorage.getItem('bidam.open.support.v1'))||{}}catch{storageOK=false;return {}}}
+const memory=read(),saved=new Set(memory.saved||[]),checks=memory.checks||{};
+function persist(){try{localStorage.setItem('bidam.open.support.v1',JSON.stringify({saved:[...saved],checks}));storageOK=true}catch{storageOK=false;toast('브라우저 저장소를 사용할 수 없어 이 화면에서만 유지됩니다.')}}
+const pages={support:'지원사업 한눈에 보기',bids:'입찰·계약 공고',calendar:'마감 달력',saved:'관심 목록'};
+let page,slide=0,q='',cat='',order='rank',filters={},month=asOf.slice(0,7),calType='',chosen='',returnFocus=null,timer,activeId='';
+const get=id=>all.find(x=>x.id===id);
+const nowKR=()=>new Date(Date.now()+9*3600000).toISOString();
+const today=()=>nowKR().slice(0,10);
+const period=(d,t)=>d+'T'+(t||'23:59')+':00';
+const passed=(d,t)=>Boolean(d&&nowKR().slice(0,16)>period(d,t).slice(0,16));
+const isClosed=x=>x.closed||passed(x.end,x.time);
+const earlyOver=x=>passed(x.pre,x.pt);
+const left=d=>Math.round((Date.parse(d)-Date.parse(today()))/86400000);
+const stamp=d=>d.replaceAll('-','.');
+const short=d=>stamp(d).slice(5);
+const dayBadge=(d,t)=>!d?'':`<span class="dd ${passed(d,t)?'past':left(d)<=10?'hot':''}">${passed(d,t)?'마감':left(d)===0?'오늘':'D-'+left(d)}</span>`;
+const term=x=>x.term&&today()>'2026-12-31'&&x.term!=='제도 안내'?'재확인 필요':x.term;
+const tile=(x)=>`<span class="tile ${x.tone}">${icon(x.icon,22)}</span>`;
+function toast(msg){clearTimeout(timer);$('toast').textContent=msg;$('toast').classList.add('show');timer=setTimeout(()=>$('toast').classList.remove('show'),2300)}
+function updateCount(){$('savedCount').textContent=saved.size?String(saved.size):''}
+function saveButton(x){const yes=saved.has(x.id),label=x.title+' 관심 '+(yes?'해제':'등록');return `<button class="save ${yes?'on':''}" aria-label="${label}" title="${label}" aria-pressed="${yes}" data-save="${x.id}">${icon('bookmark',21)}</button>`}
+const promo=[
+['energy','부산 소상공인 에너지바우처','전기·수도 요금과 차량 연료비에 쓸 수 있는 <b>동백전 20만 원</b>을 지원해요.'],
+['fund','장애인기업지원자금','운전자금을 <b>연 2% 고정금리</b>로 최대 1억 원까지 신청할 수 있는 정책융자예요.'],
+['busanfund','부산 중소기업·소상공인 자금','부산시의 <b>이자 지원, 저금리 융자와 특례보증</b> 조건을 한곳에서 확인하세요.']
+];
+function showSlide(){
+ const [id,title,desc]=promo[slide],x=get(id);
+ $('hero').innerHTML=`<div class="heroText"><div class="eyebrow">${icon('sparkle',18)} ${isClosed(x)?'마감된 사업':today()>'2026-12-31'?'지난 사업 안내':'주목할 지원사업'}</div><h2>${title}</h2><p>${desc}</p><button class="primary" data-detail="${id}">상세 보기</button></div><img src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20350%20256%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cdefs%3E%0A%3ClinearGradient%20id%3D%22rear%22%20x2%3D%22.2%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2392c5ff%22%2F%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%234783ff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%233153e3%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22back%22%20x1%3D%22.4%22%20x2%3D%22.6%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%235e99fc%22%2F%3E%3Cstop%20offset%3D%22.75%22%20stop-color%3D%22%23234ace%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22paper%22%20x2%3D%22.3%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22white%22%2F%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23f9fdff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23adceff%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22pedge%22%20x2%3D%22.95%22%20y2%3D%22.9%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23acccff%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22face%22%20x1%3D%22.4%22%20x2%3D%22.9%22%20y1%3D%220%22%20y2%3D%22.9%22%3E%3Cstop%20stop-color%3D%22%238dccff%22%2F%3E%3Cstop%20offset%3D%22.18%22%20stop-color%3D%22%236daaff%22%2F%3E%3Cstop%20offset%3D%22.58%22%20stop-color%3D%22%234285ff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232858e8%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22side%22%20x2%3D%22.7%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2377beff%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%233f80fa%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231643d3%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22shine%22%20x1%3D%220%22%20x2%3D%22.31%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.9%22%2F%3E%3Cstop%20offset%3D%22.6%22%20stop-color%3D%22white%22%20stop-opacity%3D%22.05%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22coinSide%22%20x1%3D%22.35%22%20y1%3D%22.03%22%20x2%3D%22.7%22%20y2%3D%22.95%22%3E%3Cstop%20stop-color%3D%22%23ffc327%22%2F%3E%3Cstop%20offset%3D%22.19%22%20stop-color%3D%22%23fff6a4%22%2F%3E%3Cstop%20offset%3D%22.36%22%20stop-color%3D%22%23ffb317%22%2F%3E%3Cstop%20offset%3D%22.65%22%20stop-color%3D%22%23f88d02%22%2F%3E%3Cstop%20offset%3D%22.76%22%20stop-color%3D%22%23ffc234%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23de7809%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22coin%22%20x1%3D%22.18%22%20y1%3D%220%22%20x2%3D%22.88%22%20y2%3D%22.95%22%3E%3Cstop%20stop-color%3D%22%23fffacd%22%2F%3E%3Cstop%20offset%3D%22.27%22%20stop-color%3D%22%23ffea74%22%2F%3E%3Cstop%20offset%3D%22.7%22%20stop-color%3D%22%23ffc331%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffa316%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22gold%22%20x1%3D%22.4%22%20x2%3D%22.56%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23eda016%22%2F%3E%3Cstop%20offset%3D%22.19%22%20stop-color%3D%22%23ffbf17%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffec85%22%2F%3E%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22tick%22%20x1%3D%22.15%22%20x2%3D%22.8%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2371f6e0%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%231ad7b5%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2305ad9a%22%2F%3E%3C%2FlinearGradient%3E%0A%3Cfilter%20id%3D%22blur%22%20x%3D%22-60%25%22%20y%3D%22-160%25%22%20width%3D%22240%25%22%20height%3D%22450%25%22%3E%3CfeGaussianBlur%20stdDeviation%3D%228%22%2F%3E%3C%2Ffilter%3E%0A%3Cfilter%20id%3D%22float%22%20x%3D%22-80%25%22%20y%3D%22-80%25%22%20width%3D%22260%25%22%20height%3D%22280%25%22%3E%3CfeDropShadow%20dx%3D%22-2%22%20dy%3D%226%22%20stdDeviation%3D%225%22%20flood-color%3D%22%232a57b6%22%20flood-opacity%3D%22.21%22%2F%3E%3C%2Ffilter%3E%0A%3Cfilter%20id%3D%22emboss%22%20x%3D%22-65%25%22%20y%3D%22-65%25%22%20width%3D%22230%25%22%20height%3D%22230%25%22%3E%3CfeDropShadow%20dx%3D%221%22%20dy%3D%222%22%20stdDeviation%3D%221%22%20flood-opacity%3D%22.6%22%20flood-color%3D%22%23cf7700%22%2F%3E%3C%2Ffilter%3E%0A%3Cpath%20id%3D%22fold%22%20d%3D%22M71%20129Q69%20116%2082%20114L142%20107Q150%20106%20156%20111L162%20116Q165%20119%20173%20118L264%20108Q276%20107%20274%20119L257%20200Q255%20211%20241%20213L90%20229Q77%20230%2077%20217Z%22%2F%3E%0A%3Cpath%20id%3D%22star%22%20d%3D%22M0-12C2-4%203-2%2011%200%203%202%202%203%200%2012-2%204-4%202-11%200-3-2-2-4%200-12%22%2F%3E%0A%3C%2Fdefs%3E%0A%3Cellipse%20cx%3D%22175%22%20cy%3D%22222%22%20rx%3D%22110%22%20ry%3D%2210%22%20fill%3D%22%234879e2%22%20opacity%3D%22.28%22%20filter%3D%22url(%23blur)%22%2F%3E%0A%3Cg%20transform%3D%22translate(4%20-5)%20rotate(1%20175%20127)%22%3E%0A%3Cpath%20d%3D%22M78%20226Q70%20224%2069%20214L51%2089Q49%2076%2062%2074L115%2068Q122%2067%20128%2073L137%2081%20226%2072Q238%2071%20240%2083L253%20203Z%22%20fill%3D%22url(%23rear)%22%20stroke%3D%22%2394c6ff%22%20stroke-width%3D%221.6%22%2F%3E%0A%3Cpath%20d%3D%22M80%20225%2056%2089Q54%2079%2065%2078L115%2072Q121%2071%20126%2077L135%2085%20229%2077Q235%2077%20236%2087L249%20202Z%22%20fill%3D%22url(%23back)%22%2F%3E%0A%3Cg%20transform%3D%22rotate(-13%20155%20126)%22%3E%3Crect%20x%3D%2290%22%20y%3D%2249%22%20width%3D%22133%22%20height%3D%22135%22%20rx%3D%2210%22%20fill%3D%22%23bad9ff%22%2F%3E%3Crect%20x%3D%2292%22%20y%3D%2247%22%20width%3D%22133%22%20height%3D%22135%22%20rx%3D%2210%22%20fill%3D%22url(%23pedge)%22%2F%3E%3C%2Fg%3E%0A%3Cg%20transform%3D%22rotate(7%20169%20120)%22%3E%0A%3Crect%20x%3D%22111%22%20y%3D%2235%22%20width%3D%22131%22%20height%3D%22141%22%20rx%3D%2211%22%20fill%3D%22%239eb8ed%22%2F%3E%0A%3Crect%20x%3D%22114%22%20y%3D%2232%22%20width%3D%22131%22%20height%3D%22141%22%20rx%3D%2211%22%20fill%3D%22url(%23paper)%22%20stroke%3D%22white%22%2F%3E%0A%3Cg%20fill%3D%22%23c4dcff%22%3E%3Crect%20x%3D%22133%22%20y%3D%2252%22%20width%3D%2252%22%20height%3D%228%22%20rx%3D%224%22%20fill%3D%22%237eb2ff%22%2F%3E%3Crect%20x%3D%22133%22%20y%3D%2271%22%20width%3D%2291%22%20height%3D%227%22%20rx%3D%223.5%22%2F%3E%3Crect%20x%3D%22133%22%20y%3D%2287%22%20width%3D%2275%22%20height%3D%227%22%20rx%3D%223.5%22%2F%3E%3C%2Fg%3E%0A%3C%2Fg%3E%0A%3Cpath%20d%3D%22M76%20218Q76%20207%2071%20136L250%20124%20237%20206Z%22%20fill%3D%22%231639b8%22%20opacity%3D%22.55%22%20filter%3D%22url(%23blur)%22%2F%3E%0A%3Cuse%20href%3D%22%23fold%22%20fill%3D%22url(%23side)%22%20transform%3D%22translate(-4%20-2)%22%2F%3E%0A%3Cuse%20href%3D%22%23fold%22%20fill%3D%22url(%23face)%22%20stroke%3D%22url(%23shine)%22%20stroke-width%3D%222.8%22%2F%3E%0A%3Cpath%20d%3D%22M87%20151L85%20128Q85%20125%2090%20124L135%20119%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20opacity%3D%22.19%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%2F%3E%0A%3Cg%20transform%3D%22translate(235%2073)%20rotate(12)%22%20filter%3D%22url(%23float)%22%3E%0A%3Cellipse%20cx%3D%22-3%22%20cy%3D%222%22%20rx%3D%2229%22%20ry%3D%2231%22%20fill%3D%22%23039c92%22%2F%3E%3Cellipse%20rx%3D%2228.5%22%20ry%3D%2231%22%20fill%3D%22url(%23tick)%22%20stroke%3D%22%2389f6e7%22%20stroke-width%3D%221.4%22%2F%3E%0A%3Cpath%20d%3D%22M-12%200-4%209%2013-10%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%3C%2Fg%3E%0A%3Cellipse%20cx%3D%22241%22%20cy%3D%22213%22%20rx%3D%2257%22%20ry%3D%2210%22%20fill%3D%22%231535b0%22%20opacity%3D%22.32%22%20filter%3D%22url(%23blur)%22%2F%3E%0A%3Cg%20transform%3D%22translate(255%20189)%20rotate(15)%22%3E%3Cellipse%20cx%3D%22-8%22%20cy%3D%223%22%20rx%3D%2241.5%22%20ry%3D%2246%22%20fill%3D%22url(%23coinSide)%22%2F%3E%0A%3Cellipse%20rx%3D%2241%22%20ry%3D%2246%22%20fill%3D%22url(%23coin)%22%20stroke%3D%22%23ffef9e%22%20stroke-width%3D%221.5%22%2F%3E%3Cellipse%20rx%3D%2233%22%20ry%3D%2237%22%20fill%3D%22url(%23coin)%22%20stroke%3D%22url(%23gold)%22%20stroke-width%3D%223%22%2F%3E%0A%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff7c2%22%20stroke-width%3D%225.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20filter%3D%22url(%23emboss)%22%3E%3Cpath%20d%3D%22M-18-13-10%2014%200-12%209%2014%2017-13M-21-3H-13M12-3H21%22%2F%3E%3C%2Fg%3E%0A%3C%2Fg%3E%3C%2Fg%3E%0A%3Cuse%20href%3D%22%23star%22%20transform%3D%22translate(45%2057)%22%20fill%3D%22%2384b0ff%22%2F%3E%3Cuse%20href%3D%22%23star%22%20transform%3D%22translate(302%20106)%20scale(.72)%22%20fill%3D%22%23fff%22%2F%3E%0A%3Cuse%20href%3D%22%23star%22%20transform%3D%22translate(293%2052)%20scale(.64)%22%20fill%3D%22%2378a7fb%22%2F%3E%3Cuse%20href%3D%22%23star%22%20transform%3D%22translate(36%20170)%20scale(.76)%22%20fill%3D%22%23fff%22%2F%3E%0A%3Ccircle%20cx%3D%22319%22%20cy%3D%22146%22%20r%3D%224.6%22%20fill%3D%22%238abdff%22%2F%3E%3Ccircle%20cx%3D%2286%22%20cy%3D%2230%22%20r%3D%224.3%22%20fill%3D%22%23fff%22%2F%3E%0A%3C%2Fsvg%3E%0D%0A" alt=""><div class="dots" role="group" aria-label="추천 사업 전환">${promo.map((v,i)=>`<button data-slide="${i}" aria-label="${v[1]}" aria-pressed="${slide===i}"></button>`).join('')}</div>`;
+}
+function highlights(){
+ const near=programs.filter(x=>x.end&&!isClosed(x)).sort((a,b)=>a.end.localeCompare(b.end)).slice(0,3);
+ return `<section class="highlights" aria-label="추천 및 마감 일정"><div id="hero" aria-live="polite"></div><div class="deadlines card"><div class="deadlineTitle"><h2>${icon('calendar',22)}다가오는 마감</h2><button data-action="show-calendar">전체 보기${icon('right',14)}</button></div><div class="deadlineRows">${near.map(x=>`<button data-detail="${x.id}">${dayBadge(x.end,x.time)}<span class="nearName">${x.title}</span><span class="nearDate">${short(x.end)}</span></button>`).join('')||'<p class="muted">등록된 지원사업 중 남은 마감이 없습니다.</p>'}</div></div></section>`;
+}
+function route(){
+ if(modal.open)modal.close();
+ const [part,kind]=location.hash.slice(1).split('/');
+ page=Object.hasOwn(pages,part)?part:'support';calType=['support','bids'].includes(kind)?kind:'';
+ q='';cat='';order='rank';filters={};chosen='';month=asOf.slice(0,7);
+ document.title='비담 | '+pages[page];
+ document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ updateCount();
+ main.innerHTML=`<div class="pageHead"><h1>${pages[page]}</h1><div class="stamp">${icon('clock',16)} ${stamp(asOf)} 기준</div></div>`+
+ (page==='support'?highlights():page==='bids'?`<div class="summary card">${[['전체 공고',bids.length],['선행기한 남음',bids.filter(x=>!earlyOver(x)).length],['선행기한 경과',bids.filter(x=>earlyOver(x)).length]].map(([label,n])=>`<button data-review="${label==='전체 공고'?'':label}">${label}<strong>${n}건</strong></button>`).join('')}<p>입찰 전 등록기한 확인<br><span>참가등록과 최종 제출 기한은 다를 수 있습니다.</span></p></div>`:page==='saved'?`<p class="explain">이 브라우저에서 관심 표시한 지원사업과 입찰·계약을 모아 볼 수 있습니다.</p>`:'')+
+ (page==='calendar'?'<div id="cal"></div>':`<section class="board" aria-label="공고 목록"><div class="tools"><div class="cats" id="cats"></div><div class="actions"><label class="search">${icon('search',19)}<input aria-label="사업명 또는 기관명 검색" type="search" autocomplete="off" placeholder="사업명, 기관명 검색" id="query"></label><button class="outline" data-action="filters" id="filterButton">${icon('filter',18)}필터</button><button class="outline export" title="현재 목록 CSV 저장" aria-label="현재 목록 CSV 저장" data-action="export">${icon('download',19)}</button></div></div><div id="applied"></div><div id="rows"></div></section>`)+
+ `<footer>주식회사 비담<span>공고 기준일 ${stamp(asOf)} · 한국시간</span><span>신청 전 공식 공고에서 변경 사항과 잔여 예산을 확인하세요.</span></footer>`;
+ if(page==='support')showSlide();
+ if(page==='calendar')calendar();else{
+ $('query').addEventListener('input',e=>{q=e.target.value;rows()});
+ rows();
+ }
+ window.scrollTo(0,0);
+}
+
+
+function selectBase(){return page==='saved'?all.filter(x=>saved.has(x.id)):page==='bids'?bids:programs}
+const labelCat=x=>page==='saved'?(x.bid?'입찰·계약':'지원사업'):x.cat;
+function filtered(useCat=true){
+ const terms=q.toLowerCase().trim().split(/\s+/);
+ const list=selectBase().filter(x=>
+ (!useCat||!cat||labelCat(x)===cat)&&(!filters.area||x.area===filters.area)&&
+
+ (!filters.status||({'고정 마감일':x.end&&!isClosed(x),'수시·확인 필요':!x.end,'마감':isClosed(x),'선행기한 남음':x.pre&&!earlyOver(x),'선행기한 경과':earlyOver(x),'마감 제외':!isClosed(x)})[filters.status])&&
+ terms.every(t=>[x.title,x.org,x.cat,x.area,x.benefit,x.id,x.intro,x.fit,x.steps.join(' ')].join(' ').toLowerCase().includes(t)));
+ const key=x=>isClosed(x)?'z'+x.end:x.end?period(x.end,x.time):'y';
+ if(order==='date')list.sort((a,b)=>key(a).localeCompare(key(b)));
+ else if(order==='name')list.sort((a,b)=>a.title.localeCompare(b.title,'ko'));
+ else if(order==='pre')list.sort((a,b)=>period(a.pre,a.pt).localeCompare(period(b.pre,b.pt)));
+ else list.sort((a,b)=>Number(!!isClosed(a))-Number(!!isClosed(b)));
+ return list;
+}
+function rows(){
+ const data=filtered(),base=filtered(false),has=Object.keys(filters).length>0;
+ const categoriesHere=page==='support'?categories:page==='bids'?['물품 공급','일반용역']:['지원사업','입찰·계약'];
+ $('cats').innerHTML=['',...categoriesHere].map(v=>`<button data-cat="${v}" aria-pressed="${v===cat}">${v||'전체'}${!v?` <span>${base.length}</span>`:''}</button>`).join('');
+ $('filterButton').classList.toggle('active',has);
+ document.querySelectorAll('[data-review]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.review===(filters.status||'')));
+ $('applied').innerHTML=has?`<div class="applied">${Object.entries(filters).map(([k,v])=>`<button data-clear="${k}">${v}${icon('close',15)}</button>`).join('')}<button data-action="reset">초기화</button></div>`:'';
+ act('.export').disabled=!data.length;
+ if(!data.length){
+ const empty=page==='saved'&&!saved.size;
+ $('rows').innerHTML=`<div class="empty card">${icon(empty?'bookmark':'search',32)}<h2>${empty?'아직 관심 목록이 비어 있습니다':'일치하는 결과가 없습니다'}</h2><p>${empty?'목록의 북마크를 누르면 여기에 저장됩니다.':'검색어나 필터 조건을 바꿔 보세요.'}</p><button class="outline" data-action="${empty?'support':'reset'}">${empty?'지원사업 보기':'검색 조건 초기화'}</button></div>`;return;
+ }
+ const bid=page==='bids';
+ const sortbutton=(field,label)=>`<button class="sort ${order===field?'sorted':''}" data-sort="${field}" title="${order===field?'기본 순서로 보기':label+'순으로 정렬'}">${label}${icon('down',14)}</button>`;
+ $('rows').innerHTML=`<div class="sheet card ${bid?'bid':''}"><div class="grid labels"><div>${sortbutton('name',bid?'공고명':page==='saved'?'사업명 · 공고명':'사업명')}</div><div>${bid?'유형':'분야'}</div><div>${bid?'사업 금액':'지원 내용'}</div><div>${bid?sortbutton('pre','선행기한'):'지역'}</div><div>${sortbutton('date',bid?'최종 마감':'신청 마감')}</div><div>관심</div></div>
+ ${data.map(x=>`<div class="grid entry" data-row="${x.id}"><div class="name">${tile(x)}<div><button data-detail="${x.id}">${x.title}</button><small>${x.org}${bid?' · '+x.area:''}</small></div></div>
+ <div class="category">${bid?`<span class="status ${x.kind==='용역'?'hold':''}">${x.kind}</span>`:x.cat}</div><div class="benefit">${x.benefit}</div>
+ <div class="region">${bid?`<span class="${earlyOver(x)?'gone':'early'}">${short(x.pre)} ${x.pt||''}</span><small>${earlyOver(x)?'기한 경과':x.pt?'등록·제출':'시각 미기재'}</small>`:x.area}</div>
+ <div class="end">${x.end?`<span>${bid?short(x.end)+' '+x.time:stamp(x.end)}</span> ${dayBadge(x.end,x.time)}`:term(x)}</div>
+ ${saveButton(x)}</div>`).join('')}</div><div class="total" aria-live="polite">총 ${data.length}건${order!=='rank'?'<button data-action="rank">기본 순서로 보기</button>':''}</div>`;
+}
+function openBox(content,style,keep=false){
+ if(!modal.open)returnFocus=document.activeElement;
+ modal.className=style;
+ modal.innerHTML=`<div class="modalPad">${content}</div>`;
+ if(!modal.open)modal.showModal();
+ document.body.classList.add('locked');
+ if(!keep)modal.scrollTop=0;
+}
+const closeButton=()=>`<button class="x" data-action="close" aria-label="닫기">${icon('close',23)}</button>`;
+function company(){
+ openBox(`<div class="modalTop"><h2 id="dialogTitle">비담 지원사업 안내</h2>${closeButton()}</div>
+ <p>주식회사 비담이 부산과 전국의 소상공인·중소기업을 위해 정리한 지원사업과 물품·용역 입찰 정보입니다.</p>
+ <h3>공고 확인</h3>
+ <p>2026년 12월 14일 기준 자료입니다. 표시한 일정은 한국시간이며, 예산 소진이나 정정 공고로 바뀔 수 있습니다. 신청 전 상세 화면에서 주관기관의 원문을 확인하세요.</p>
+ <h3>마감 달력</h3><p>신청 마감일과 입찰 전 등록·제출 기한을 구분해 표시합니다. 시각이 없는 기한은 공고문에서 정확한 접수 시간을 확인하세요.</p>
+ <h3>관심 목록과 준비 목록</h3><p>관심 표시와 준비 항목은 이 브라우저에만 저장됩니다. 브라우저 데이터를 지우면 목록도 함께 삭제됩니다.</p>`,'companyBox');
+}
+function showFilters(){
+ const fields=[['area','지역',['부산','전국']],['status','기한',page==='bids'?['선행기한 남음','선행기한 경과','마감 제외','마감']:['고정 마감일','수시·확인 필요','마감 제외','마감']]];
+ 
+ openBox(`<div class="modalTop"><h2 id="dialogTitle">목록 필터</h2>${closeButton()}</div><form id="filters">${fields.map(([key,name,opts])=>`<fieldset><legend>${name}</legend>${['',...opts].map(v=>`<label><input type="radio" value="${v}" name="${key}" ${(filters[key]||'')===v?'checked':''}><span>${v||'전체'}</span></label>`).join('')}</fieldset>`).join('')}
+ <fieldset><legend>정렬</legend>${[['rank','기본순'],['date','마감일순'],['name','이름순'],...(page==='bids'?[['pre','선행기한순']]:[])].map(([k,l])=>`<label><input name="sort" type="radio" value="${k}" ${order===k?'checked':''}><span>${l}</span></label>`).join('')}</fieldset><div class="links"><button class="outline" type="button" data-action="resetFilters">초기화</button><button type="submit" class="primary">적용하기</button></div></form>`,'filterModal');
+ $('filters').onsubmit=e=>{e.preventDefault();const v=Object.fromEntries(new FormData(e.target));order=v.sort;delete v.sort;filters=Object.fromEntries(Object.entries(v).filter(([k,a])=>a));modal.close();rows()};
+}
+function detail(id){
+ const x=get(id);if(!x)return;
+ activeId=id;
+ const checkNum=(checks[id]||[]).length;
+ openBox(`<div class="modalTop">${tile(x)}<span class="muted">${x.area} · ${x.cat}</span>${saveButton(x)}${closeButton()}</div>
+ <h2 class="dtitle" id="dialogTitle">${x.title}</h2><div class="muted">${x.org}${x.bid?' · '+x.id:''}</div>
+ <dl class="facts"><dt>${x.bid?'사업 금액':'지원 내용'}</dt><dd><strong>${x.benefit}</strong></dd>
+ ${x.pre?`<dt>선행기한</dt><dd>${stamp(x.pre)} ${x.pt||''} ${dayBadge(x.pre,x.pt)}<br>${x.preText}</dd>`:''}
+ <dt>${x.bid?'최종 마감':x.term==='제도 안내'?'구분':'신청 기한'}</dt><dd>${x.end?stamp(x.end)+' '+(x.time||'')+' '+dayBadge(x.end,x.time):term(x)}</dd></dl>
+ <p>${x.intro}</p><h3>신청 전 확인 사항</h3>
+ ${x.bid&&earlyOver(x)&&!isClosed(x)?'<p class="warn">선행기한이 지났습니다. 기한 안에 등록·제출을 마친 경우에만 다음 절차를 검토하세요.</p>':''}
+ <p>${x.fit}</p><h3>준비 목록 <span id="checkNum">${checkNum} / ${x.steps.length}</span></h3>
+ <div class="tasks">${x.steps.map((step,i)=>`<label><input type="checkbox" data-check="${i}" ${(checks[id]||[]).includes(i)?'checked':''}><span>${step}</span></label>`).join('')}</div>
+ <small class="storage">체크한 항목은 이 브라우저에만 저장됩니다.</small>
+ ${x.contact?`<h3>문의처</h3><p>${x.contact}</p>`:`<small class="storage">2026년 12월 14일 확인한 공고 000차 기준입니다. 정정·취소 여부와 등록 시각은 나라장터에서 다시 확인하세요.</small>`}
+ <div class="links">${[[x.bid?'나라장터 공고':'공식 안내 보기',x.url],x.extra,x.more].filter(Boolean).map(([label,url],i)=>`<a class="${i===0?'primary':'outline'}" href="${esc(url)}" rel="noopener noreferrer" target="_blank">${label}</a>`).join('')}</div>`,'detail');
+}
+
+
+function calendar(){
+ const [year,m]=month.split('-').map(Number),n=new Date(Date.UTC(year,m,0)).getUTCDate(),start=new Date(Date.UTC(year,m-1,1)).getUTCDay();
+ const events=all.filter(x=>!calType||(calType==='bids'&&x.bid)||(calType==='support'&&!x.bid)).flatMap(x=>[
+ ...(x.pre?[{x,date:x.pre,time:x.pt,type:'선행',cls:'pre'}]:[]),
+ ...(x.end?[{x,date:x.end,time:x.time,type:x.bid?'입찰':'지원',cls:x.bid?'last':'apply'}]:[])
+ ]).filter(e=>e.date.startsWith(month)).sort((a,b)=>period(a.date,a.time).localeCompare(period(b.date,b.time)));
+ const agenda=events.filter(e=>!chosen||chosen===e.date);
+ const days=Array.from({length:Math.ceil((n+start)/7)*7},(_,i)=>{
+ const k=i-start+1;if(k<1||k>n)return '<span></span>';
+ const date=month+'-'+String(k).padStart(2,'0'),ev=events.filter(e=>e.date===date);
+ return `<button data-day="${date}" class="${date===chosen?'picked':''} ${date===today()?'today':''}" aria-label="${k}일 일정 ${ev.length}건" aria-pressed="${date===chosen}"><b>${k}</b><div>${['pre','last','apply'].map((v,i)=>{const a=ev.filter(e=>e.cls===v).length;return a?`<span class="${v}">${['선행','입찰','지원'][i]} ${a}</span>`:''}).join('')}</div></button>`;
+ }).join('');
+ $('cal').innerHTML=`<div class="calHead"><div class="month"><button data-move="-1" aria-label="이전 달">${icon('left')}</button><h2>${year}년 ${m}월</h2><button data-move="1" aria-label="다음 달">${icon('right')}</button><button class="outline" data-action="today">오늘</button></div>
+ <div class="cats">${[['','전체'],['support','지원사업'],['bids','입찰·계약']].map(([v,l])=>`<button data-type="${v}" aria-pressed="${calType===v}">${l}</button>`).join('')}</div></div>
+ <div class="calGrid"><div class="card monthCard"><div class="days">${'일월화수목금토'.split('').map(v=>`<strong>${v}</strong>`).join('')}${days}</div>
+ <div class="legend"><span class="pre">입찰 선행기한</span><span class="last">입찰 마감</span><span class="apply">지원사업 마감</span></div></div>
+ <section class="card agenda"><div class="agendaTitle"><h2>${chosen?short(chosen)+' 일정':'이번 달 일정'} <em>${agenda.length}</em></h2>${chosen?'<button data-action="all-days">한 달 보기</button>':''}</div>
+ <div class="evlist">${agenda.map(({x,date,time,type,cls})=>`<button data-detail="${x.id}" class="${passed(date,time)?'done':''}"><div><span class="${cls}">${type}</span>${short(date)} ${time||''} ${passed(date,time)?'· 경과':''}</div><b>${x.title}</b><small>${type==='선행'?x.preText:x.org}</small></button>`).join('')||'<div class="empty">등록된 마감 일정이 없습니다.</div>'}</div></section></div><p class="muted hint">마감일이 정해진 항목만 표시합니다. 날짜를 선택하면 당일 일정을 볼 수 있습니다.</p>`;
+}
+function download(){
+ const lines=[['사업명','기관','분야','지역','지원 내용 또는 금액','선행기한','선행 조건','마감','기한 안내','신청 전 확인 사항','준비 목록','공식 링크','자료 기준일'],
+ ...filtered().map(x=>[x.title,x.org,x.cat,x.area,x.benefit,x.pre?x.pre+' '+(x.pt||''):'',x.preText,x.end?x.end+' '+(x.time||''):term(x),isClosed(x)?'마감':(x.bid&&earlyOver(x)?'선행기한 경과':(x.end?'기한 확인':x.term)),x.fit,x.steps.map((v,i)=>((checks[x.id]||[]).includes(i)?'[완료] ':'[ ] ')+v).join(' / '),x.url,asOf])];
+ const file=new Blob(['\ufeff'+lines.map(arr=>arr.map(s=>'"'+String(s||'').replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv;charset=utf-8;'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download='비담_'+pages[page].replaceAll(' ','')+'_'+asOf+'.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+}
+document.addEventListener('click',e=>{
+ const btn=e.target.closest('button,[data-row]');
+ if(!btn)return;
+ const d=btn.dataset;
+ if(d.save){
+ const id=d.save,x=get(id),on=!saved.has(id);
+ if(on)saved.add(id);else saved.delete(id);persist();updateCount();
+ const inModal=!!btn.closest('dialog');
+ if(page==='saved'&&!on)rows();
+ document.querySelectorAll(`[data-save="${id}"]`).forEach(b=>b.outerHTML=saveButton(x));
+ act(`${inModal?'dialog':'main'} [data-save="${id}"]`)?.focus({preventScroll:true});
+ if(storageOK&&!inModal)toast(on?'관심 목록에 저장했습니다.':'관심 목록에서 해제했습니다.');
+ }
+ else if(d.detail||d.row)detail(d.detail||d.row);
+ else if(d.slide){slide=Number(d.slide);showSlide();act(`[data-slide="${slide}"]`).focus({preventScroll:true})}
+ else if('cat' in d){cat=d.cat;rows();act(`[data-cat="${cat}"]`).focus({preventScroll:true})}
+ else if('review' in d){if(d.review)filters.status=d.review;else delete filters.status;rows()}
+ else if(d.sort){order=order===d.sort?'rank':d.sort;rows()}
+ else if(d.clear){delete filters[d.clear];rows()}
+ else if(d.day){chosen=chosen===d.day?'':d.day;calendar()}
+ else if(d.move){const cur=new Date(month+'-01T00:00:00Z');cur.setUTCMonth(cur.getUTCMonth()+Number(d.move));month=cur.toISOString().slice(0,7);chosen='';calendar()}
+ else if('type'in d){calType=d.type;chosen='';calendar()}
+ else switch(d.action){
+ case 'company':company();break;
+ case 'show-calendar':location.hash='calendar/support';break;
+ case 'support':location.hash='support';break;
+ case 'filters':showFilters();break;
+ case 'close':modal.close();break;
+ case 'rank':order='rank';rows();break;
+ case 'export':download();break;
+ case 'reset':filters={};order='rank';q='';cat='';$('query').value='';rows();break;
+ case 'resetFilters':document.querySelectorAll('#filters input').forEach(i=>i.checked=i.value===''||i.value==='rank');break;
+ case 'today':month=today().slice(0,7);chosen=today();calendar();break;
+ case 'all-days':chosen='';calendar();break;
+ }
+});
+modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+modal.addEventListener('close',()=>{document.body.classList.remove('locked');modal.innerHTML='';if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true});activeId=''});
+modal.addEventListener('change',e=>{
+ if(e.target.hasAttribute('data-check')){
+ checks[activeId]=Array.from(modal.querySelectorAll('[data-check]:checked'),v=>Number(v.dataset.check));
+ $('checkNum').textContent=checks[activeId].length+' / '+get(activeId).steps.length;persist();
+ if(!storageOK)act('.storage').textContent='이 브라우저에서 저장할 수 없어 현재 화면에서만 유지됩니다.';
+ }
+});
+window.addEventListener('hashchange',route);
+let minute=nowKR().slice(0,16);
+function refresh(){
+ const current=nowKR().slice(0,16);if(current===minute||modal.open)return;
+ minute=current;
+ if(page==='calendar'){const y=act('.evlist')?.scrollTop||0;calendar();act('.evlist').scrollTop=y}
+ else{if(page==='support'){const fragment=document.createElement('template');fragment.innerHTML=highlights();act('.deadlines').replaceWith(fragment.content.querySelector('.deadlines'));showSlide()}rows()}
+}
+window.addEventListener('focus',refresh);
+setInterval(()=>{if(!document.hidden&&!document.activeElement?.closest('button,input'))refresh()},30000);
+route();
+
+
+</script>
+</body>
+</html>
